@@ -1,0 +1,36 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #f6f1ea;
+  color: #3b2a20;
+}
+main {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 24px;
+}
+h1 { text-align: center; }
+
+button, select {
+  font: inherit;
+  padding: 8px 14px;
+  margin: 4px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+button { background: #6f4e37; color: white; }
+button:hover { background: #4e3526; }
+select { background: white; color: #3b2a20; }
+
+ul { list-style: none; padding: 0; }
+li {
+  display: flex;
+  align-items: center;
+  background: white;
+  padding: 10px 16px;
+  margin-bottom: 8px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+li button:first-of-type { margin-left: auto; }

@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { categories, produits } from "./data/menu";
+import Commande from './Commande.jsx'
 
 export default function App() {
   const [choix, setChoix] = useState(0);
@@ -50,6 +51,7 @@ export default function App() {
         ))}
       </ul>
       <strong>Total : {total} DH</strong>
+      <Commande total={total} vider={() => setPanier({})}/>
     </main>
   );
 }
